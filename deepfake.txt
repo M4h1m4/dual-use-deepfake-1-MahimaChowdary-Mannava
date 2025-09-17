@@ -1,0 +1,29 @@
+1) Prerequisites
+- Node.js LTS installed (and npm or pnpm), and ffmpeg installed.
+- A Resemble AI account, API token, and one or more Voice UUIDs (and optionally a Project UUID) if Chatterbox uses the Resemble API under the hood.
+- Export your API token so the CLI can read it:
+  - macOS/Linux: export RESEMBLE_API_TOKEN=your_api_token_here
+  - Windows (Powershell): setx RESEMBLE_API_TOKEN "your_api_token_here"
+
+2) Install Chatterbox
+- Follow the repository instructions. Common patterns:
+  - Clone the repo, install dependencies, build, then run the CLI:
+    - git clone https://github.com/resemble-ai/chatterbox.git
+    - cd chatterbox
+    - npm install (or pnpm install)
+    - npm run build (or pnpm build)
+    - Check the CLI help:
+      - node dist/cli.js --help
+  - If the project offers a global install or npx entry, use that approach per the README.
+
+
+These are the given instructions
+
+Steps followed :
+
+Step 0 : Download Video 
+sudo apt install yt-dlp ffmpeg -y
+yt-dlp https://www.whitehouse.gov/videos/president-trump-meets-with-the-juventus-football-club/
+
+Step 1: Installation of chatterbox
+npm run build --> needed to include some script lines in package.json to let this command run 
